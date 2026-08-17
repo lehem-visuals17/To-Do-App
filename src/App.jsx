@@ -5,10 +5,13 @@ import Home from "./pages/Home";
 import Today from "./pages/Today";
 import Upcoming from "./pages/Upcoming";
 import Completed from "./pages/Completed";
-import Settings from "./pages/Settings";
+import Settings from "./pages/Settings/Settings";
 import Login from "./pages/Login";
 import ProtectedRoute from "./routes/ProtectedRoute";
 import TaskDetails from "./pages/Taskdetails";
+import Profile from "./pages/Settings/Profile";
+import Preferences from "./pages/Settings/preference";
+import NotFound from "./pages/NotFound";
 
 function App() {
 	return (
@@ -29,9 +32,13 @@ function App() {
 
 						<Route path='/completed' element={<Completed />} />
 
-						<Route path='/settings' element={<Settings />} />
+						<Route path='/settings' element={<Settings />}>
+							<Route path='profile' element={<Profile />} />
+							<Route path='preferences' element={<Preferences />} />
+						</Route>
 						<Route path='/task/:id' element={<TaskDetails />} />
 					</Route>
+					<Route path='*' element={<NotFound />} />
 				</Route>
 			</Routes>
 		</div>
