@@ -12,10 +12,12 @@ import TaskDetails from "./pages/Taskdetails";
 import Profile from "./pages/Settings/Profile";
 import Preferences from "./pages/Settings/preference";
 import NotFound from "./pages/NotFound";
+import ZustandTest from "./components/ZustandTest";
 
 function App() {
 	return (
 		<div>
+			<ZustandTest />
 			{/*	// add protected routes
 			// add dynamic routes for tasks
 			// add 404 page
