@@ -12,18 +12,17 @@ import TaskDetails from "./pages/Taskdetails";
 import Profile from "./pages/Settings/Profile";
 import Preferences from "./pages/Settings/preference";
 import NotFound from "./pages/NotFound";
-import ZustandTest from "./components/ZustandTest";
-
+import Signup from "./pages/signup";
 function App() {
 	return (
 		<div>
-			<ZustandTest />
 			{/*	// add protected routes
 			// add dynamic routes for tasks
 			// add 404 page
 			// add nested routes*/}
 			<Routes>
 				<Route path='/Login' element={<Login />} />
+				<Route path='/signup' element={<Signup />} />
 				<Route element={<ProtectedRoute />}>
 					<Route element={<DashboardLayout />}>
 						<Route path='/' element={<Home />} />

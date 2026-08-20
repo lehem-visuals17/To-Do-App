@@ -1,9 +1,9 @@
 import { Navigate, Outlet } from "react-router-dom";
 
 export default function ProtectedRoute() {
-	const isAuthenticated = localStorage.getItem("isAuthenticated") === "true";
+	const isLoggedIn = localStorage.getItem("isLoggedIn") === "true";
 
-	if (!isAuthenticated) {
+	if (!isLoggedIn) {
 		return <Navigate to='/login' replace />;
 	}
 
